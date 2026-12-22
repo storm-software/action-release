@@ -139,6 +139,7 @@ derived SHAs and the `tag` input.
 | `workflow-id` | `release.yml` | Workflow file for last successful run lookup |
 | `main-branch-name` | `main` | Main branch for Nx affected base |
 | `error-on-no-successful-workflow` | `false` | Fail when no successful workflow is found |
+| `last-successful-event` | `push` | Event of the last successful run used as base; `workflow_dispatch` for releases started by hand |
 | `devenv-profile` | `production` | Profile for `devenv --profile` |
 | `tag` | _(empty)_ | Optional tag override (`TAG`) |
 | `release-args` | _(empty)_ | Extra args after base/head SHAs |
